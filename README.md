@@ -17,11 +17,11 @@
 
 ## 👨‍💻 Professional Profile
 
-- 📖 **Current Role:** QA Automation Engineer @ **Qait.dev**
+- 📖 **Current Role:** Fullstack developer @ **Qait.dev**
 - 🎓 **Education:** 2nd year student @ **Astana IT University**
-- 🌍 **Location:** Kazakhstan
+- 🌍 **Location:** Astana, Kazakhstan
 - 🏗️ **Focus:** Web & mobile automation testing, full-stack development
-- 💬 **Expertise:** QA automation, API testing, web/mobile test frameworks
+- 💬 **Expertise:** QA automation, API testing, web/mobile test frameworks, Authomatization system
 - 📫 **Contact:** [LinkedIn Profile](https://www.linkedin.com/in/beknur-tanibergen-403b2938a/)
 
 ---

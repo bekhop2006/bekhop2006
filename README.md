@@ -117,7 +117,7 @@ const beknur = {
     <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
   </a>
   <a href="https://tanibergen.me/">
-    <img src="https://img.shields.io/badge/Website-tanibergen.me-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
+    <img src="https://img.shields.io/badge/tanibergen.me-111111?style=for-the-badge" alt="tanibergen.me" />
   </a>
 </div>
 

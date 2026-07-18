@@ -1,7 +1,7 @@
 <h1 align="center">Hi there 👋, I'm Beknur Tanibergen</h1>
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=28&pause=1000&color=0CF722&center=true&vCenter=true&width=600&height=70&lines=QA+Automation+Engineer;Web+%26+Mobile+Testing;Full-Stack+Developer;Always+Learning+and+Building" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=0CF722&center=true&vCenter=true&width=600&height=70&lines=QA+Automation+Engineer;Web+%26+Mobile+Testing;Full-Stack+Developer;Always+Learning+and+Building" alt="Typing SVG" />
 </div>
 
 <br>
@@ -86,15 +86,20 @@ const beknur = {
 ## 🚀 GitHub Stats & Activity
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=bekhop2006&show_icons=true&theme=radical&bg_color=0D1117&hide_border=true&count_private=true" alt="GitHub Stats" height="200" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=bekhop2006&theme=radical&background=0D1117&hide_border=true" alt="GitHub Streak" height="200" />
+  <img src="https://github-readme-stats.shion.dev/api?username=bekhop2006&show_icons=true&theme=radical&bg_color=0D1117&hide_border=true&count_private=true" alt="GitHub Stats" height="200" />
+  <img src="https://streak-stats.demolab.com/?user=bekhop2006&theme=radical&background=0D1117&hide_border=true" alt="GitHub Streak" height="200" />
 </div>
 
 <br>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bekhop2006&langs_count=8&layout=compact&theme=radical&bg_color=0D1117&hide_border=true" alt="Top Languages" height="200" />
-  <img src="https://github-profile-trophy.vercel.app/?username=bekhop2006&theme=radical&no-bg=true&no-frame=true&column=4&margin-w=15&margin-h=15" alt="GitHub Trophies" height="200" />
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=bekhop2006&langs_count=8&layout=compact&theme=radical&bg_color=0D1117&hide_border=true" alt="Top Languages" height="200" />
+</div>
+
+<br>
+
+<div align="center">
+  <img src="https://github-profile-trophy-tawny.vercel.app/?username=bekhop2006&theme=radical&no-bg=true&no-frame=true&column=4&margin-w=15&margin-h=15" alt="GitHub Trophies" />
 </div>
 
 ---

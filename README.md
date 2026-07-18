@@ -83,23 +83,37 @@ const beknur = {
   </tr>
 </table>
 
-## 🚀 GitHub Stats & Activity
+## 📊 GitHub Analytics
 
 <div align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=bekhop2006&show_icons=true&theme=radical&bg_color=0D1117&hide_border=true&count_private=true" alt="GitHub Stats" height="200" />
-  <img src="https://streak-stats.demolab.com/?user=bekhop2006&theme=radical&background=0D1117&hide_border=true" alt="GitHub Streak" height="200" />
+  <img src="https://streak-stats.demolab.com/?user=bekhop2006&theme=radical&background=0D1117&hide_border=true&border_radius=10" alt="GitHub Streak" width="85%" />
 </div>
 
 <br>
 
 <div align="center">
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=bekhop2006&langs_count=8&layout=compact&theme=radical&bg_color=0D1117&hide_border=true" alt="Top Languages" height="200" />
+  <table>
+    <tr>
+      <td valign="top" width="50%">
+        <img src="https://github-readme-stats.shion.dev/api?username=bekhop2006&show_icons=true&include_all_commits=true&count_private=true&theme=radical&bg_color=0D1117&hide_border=true&rank_icon=github" alt="GitHub Stats" />
+      </td>
+      <td valign="top" width="50%">
+        <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=bekhop2006&layout=compact&langs_count=6&theme=radical&bg_color=0D1117&hide_border=true" alt="Top Languages" />
+      </td>
+    </tr>
+  </table>
 </div>
 
 <br>
 
 <div align="center">
-  <img src="https://github-profile-trophy-tawny.vercel.app/?username=bekhop2006&theme=radical&no-bg=true&no-frame=true&column=4&margin-w=15&margin-h=15" alt="GitHub Trophies" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=bekhop2006&bg_color=0D1117&color=FE428E&line=FE428E&point=F8D847&area=true&hide_border=true&custom_title=Contribution%20Graph" alt="Contribution Graph" width="100%" />
+</div>
+
+<br>
+
+<div align="center">
+  <img src="https://github-profile-trophy-tawny.vercel.app/?username=bekhop2006&theme=radical&no-bg=true&no-frame=true&column=7&margin-w=8&margin-h=8&row=1" alt="GitHub Trophies" />
 </div>
 
 ---
